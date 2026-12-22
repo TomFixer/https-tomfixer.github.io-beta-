@@ -1,0 +1,12 @@
+Package: com.tomfixer.displayrecorder
+Name: Display Recorder
+Version: 1.0.0
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, firmware (>= 5.0), firmware (<< 11.0)
+Filename: debs/cydiastore_com.booleanmagic.displayrecorder_v1.3.22~beta1.deb
+Size: 914570
+MD5sum: c337781a37e78e81958869803fa1095b
+SHA1: b22f79cbacbda918f02152786aa96650b86b38a0
+SHA256: 8115a5c0d537d5a0d59c121d28f113504058663910c3828a9c31905df6ad0897
+Section: App
+Description:

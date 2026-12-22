@@ -1,0 +1,20 @@
+Origin: TomFixer
+Label: TomFixer
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Static architecture manifest mapping suite indices.
+MD5Sum:
+ c4821213ce12be161f297334c8609b1c 444 Packages
+ baa6173798a70d58f8c74c940fc21f9c 340 Packages.gz
+ baa6173798a70d58f8c74c940fc21f9c 340 Packages.bz2
+SHA1:
+ 7b857bee61d080e3e7f8dbbd452f5a3ac98c9693 444 Packages
+ 73a3202f368952b1a3aef02896ae9b7f9f4b9204 340 Packages.gz
+ 73a3202f368952b1a3aef02896ae9b7f9f4b9204 340 Packages.bz2
+SHA256:
+ 3d49bbb89ddcc66caadd8dfdfb0d310c7d3f4c5a7dcc335dc45f3d55d672ca51 444 Packages
+ 08643ba7d3d61f488e66bc0c0bd4f4e52e8dfeec91517b673baaba43f9d7f702 340 Packages.gz
+ 08643ba7d3d61f488e66bc0c0bd4f4e52e8dfeec91517b673baaba43f9d7f702 340 Packages.bz2
